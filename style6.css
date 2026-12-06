@@ -1,0 +1,247 @@
+
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+    background-color: #f5f1df;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #252525;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #e9e5c8;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #159b75;
+}
+
+/* MAIN */
+main {
+    width: 95%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* BANNER */
+.banner {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+    margin: 25px 0;
+    border-radius: 18px;
+}
+
+.banner h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.banner p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* TOMBOL BANNER */
+.tombol-banner {
+    display: inline-block;
+    background-color: #55c99b;
+    color: #173d30;
+    text-decoration: none;
+    padding: 9px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.tombol-banner:hover {
+    background-color: #32a979;
+    color: white;
+}
+
+/* BAGIAN PRODUK */
+.produk-section {
+    margin: 25px 0;
+}
+
+.produk-section > h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* PRODUK TERSUSUN KE BAWAH */
+.daftar-produk {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CARD PRODUK */
+.produk {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.produk:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* GAMBAR PRODUK */
+.produk img {
+    width: 50%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* NAMA PRODUK */
+.produk h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+/* DESKRIPSI */
+.produk p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #666;
+}
+
+/* HARGA */
+.produk .harga {
+    font-size: 14px;
+    color: #444;
+    margin-top: 10px;
+}
+
+/* TOMBOL CHECKOUT */
+.tombol {
+    background-color: #e9e5d5;
+    color: #333;
+    border: 1px solid #aaa;
+    padding: 7px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tombol:hover {
+    background-color: #55c99b;
+    color: white;
+    border-color: #55c99b;
+}
+
+/* TENTANG */
+.tentang {
+    margin-top: 30px;
+    padding: 15px 0;
+}
+
+.tentang h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.tentang p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* KONTAK */
+.kontak {
+    margin-top: 20px;
+    padding: 15px 0;
+}
+
+.kontak h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.kontak p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* FOOTER */
+footer {
+    padding: 15px 3%;
+    color: #444;
+    font-size: 13px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .banner {
+        padding: 40px 15px;
+    }
+
+    .banner h2 {
+        font-size: 19px;
+    }
+
+    .produk img {
+        height: 160px;
+    }
+}
